@@ -15,9 +15,10 @@
         <!-- Other Hibernate properties (optional) -->
         <property name="hibernate.show_sql">true</property>
         <property name="hibernate.format_sql">true</property>
-        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.hbm2ddl.auto">create</property>
 
         <mapping class="com.yash.entity.Student" />
+        <mapping class="com.yash.entity.StudentAddress" />
 
     </session-factory>
 </hibernate-configuration>
